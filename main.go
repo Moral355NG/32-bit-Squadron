@@ -101,7 +101,6 @@ func (g *Game) Init() {
 	case 0:
 		bgColour = color.RGBA{8, 54, 0, 255}
 	case 1:
-		// to change later
 		bgColour = color.RGBA{218, 218, 218, 255}
 	case 2:
 		bgColour = color.RGBA{189, 167, 101, 255}
