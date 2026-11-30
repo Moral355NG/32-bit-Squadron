@@ -16,7 +16,6 @@
 package main
 
 import (
-	"image"
 	"image/color"
 	"math/rand"
 )
@@ -65,10 +64,6 @@ func (obj *Object) Update() {
 			obj.vel = 7
 		}
 	}
-}
-
-func (obj *Object) hitbox() image.Rectangle {
-	return image.Rect(int(obj.x-32), int(obj.y-32), int(obj.x+32), int(obj.y+32))
 }
 
 type Objects struct {

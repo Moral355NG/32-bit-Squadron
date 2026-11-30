@@ -43,7 +43,6 @@ const (
 var (
 	scene          int
 	points         int
-	multiplier     float64
 	windowWidth    int
 	windowHeight   int
 	animationIndex int
