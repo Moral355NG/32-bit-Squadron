@@ -33,15 +33,12 @@ type Player struct {
 	sheetX int
 	sheetY int
 	width  float64
-	height float64 ``
+	height float64
 	vel    float64
 	state  int
 }
 
 func (p *Player) Update() {
-	p.y = float64(baseHeight)
-	//handle player input
-
 	// player movement
 	if ebiten.IsKeyPressed(ebiten.KeyArrowLeft) && ebiten.IsKeyPressed(ebiten.KeyArrowRight) {
 		p.state = centre
