@@ -94,7 +94,7 @@ func (g *Game) Init() {
 	}()
 
 	op = &ebiten.DrawImageOptions{}
-	scene = gameWorld
+	scene = mainMenu
 	biome = rand.Intn(3)
 	switch biome {
 	case 0:
@@ -192,7 +192,8 @@ func (g *Game) Update() error {
 func (g *Game) Draw(screen *ebiten.Image) {
 	switch scene {
 	case mainMenu:
-		screen.Fill(color.RGBA{50, 50, 50, 255})
+		screen.Fill(color.RGBA{0, 0, 0, 255})
+		ebitenutil.DebugPrint(screen, "32-bit Squadron v1.1.0-alpha.1 - Start Menu (Press Space to Start) - Needs Proper UI")
 	case gameWorld:
 		screen.Fill(bgColour)
 
@@ -226,7 +227,7 @@ func (g *Game) Draw(screen *ebiten.Image) {
 		screen.Fill(color.RGBA{0, 0, 0, 255})
 		ebitenutil.DebugPrint(screen, "32-bit Squadron v1.1.0-alpha.1 - Game Over (Press Space to Restart) - "+fmt.Sprintf("Points: %d", points))
 	default:
-		scene = gameWorld
+		scene = mainMenu
 	}
 
 }
